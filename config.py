@@ -1,21 +1,21 @@
 # PRIME VPS HUB - Bot only configuration
-BOT_TOKEN = "PUT_TELEGRAM_BOT_TOKEN_HERE"
-ADMIN_ID = 123456789
-ADMIN_USERNAME = "your_admin_username"
+BOT_TOKEN = "9298730710:AAGJdDjDyyq-i6imgUgo_BnUuofmis7csBg9298730710:AAGJdDjDyyq-i6imgUgo_BnUuofmis7csBg"
+ADMIN_ID = 8750144020
+ADMIN_USERNAME = "@HASAN_BHAI_HB"
 
 # KidsVPS Reseller API
 KIDSVPS_BASE_URL = "https://api.reseller.wabsite.top/v1"
-KIDSVPS_API_KEY = "PUT_KIDSVPS_RESELLER_API_KEY_HERE"
+KIDSVPS_API_KEY = "kvps_live_5661722f4842e16d0308133778c90feb9f6162d0"
 
 # Telegram webhook. Keep this secret private.
-WEBHOOK_SECRET = "CHANGE_TO_A_LONG_RANDOM_SECRET"
+WEBHOOK_SECRET = "Hasanbhai1234bhai56789bdbsjs_hsbsn893973nbssj76__nhhsj_jssh"
 PUBLIC_BASE_URL = "https://prime-vps-hub-24u6.onrender.com"
 
 # Payment is MANUAL. Admin must verify the transaction before approval.
 PAYMENT_NUMBERS = {
-    "bKash": "017XXXXXXXX",
-    "Nagad": "017XXXXXXXX",
-    "Rocket": "017XXXXXXXX",
+    "bKash": "01820583511",
+    "Nagad": "01820583511",
+    "Rocket": "01820583511",
 }
 
 # Customer-facing prices in BDT. Keys must exactly match KidsVPS package names.
